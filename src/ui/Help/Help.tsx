@@ -224,11 +224,14 @@ export function Help() {
       <div className="panel">
         <h2>Caveats</h2>
         <p>
-          This is a planning tool, not tax preparation software or financial advice. The tax engine applies
-          2025 federal rules and a simplified state model; state treatment in particular is approximated.
-          Bracket indexing for future years uses constant CPI, which understates both bracket creep and
-          IRMAA tier drift. Life is also more complicated than any model - use the output as a starting
-          point for conversations with a fee-only CFP or tax professional.
+          This is a planning tool, not tax preparation software or financial advice. The results are
+          educational ideas and potential solutions for your review only. No financial planner, advisor,
+          or tax professional was involved in creating or validating any output, and no recommendation
+          should be treated as individualized financial advice. The tax engine applies 2025 federal rules
+          and a simplified state model; state treatment in particular is approximated. Bracket indexing
+          for future years uses constant CPI, which understates both bracket creep and IRMAA tier drift.
+          Life is also more complicated than any model - use the output as a starting point for
+          conversations with a qualified professional.
         </p>
       </div>
     </div>

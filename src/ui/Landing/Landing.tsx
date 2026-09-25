@@ -18,14 +18,19 @@ export function Landing({ onLaunch }: { onLaunch: () => void }) {
 
       <section className="landing-hero">
         <h1>
-          Plan retirement the way a <span className="accent">fee-only planner</span> would -
-          without sharing your data.
+          Explore retirement strategies with a transparent modeling tool.
         </h1>
         <p className="landing-sub">
           Retire Right models Roth conversions, RMDs, Medicare IRMAA surcharges, Social Security
-          timing, federal and state tax, and heir-tax impact - all in your browser. Nothing leaves
-          your computer. Free forever.
+          timing, federal and state tax, and heir-tax impact - all in your browser. The output is
+          intended as educational ideas and potential solutions, not personalized financial advice.
+          Nothing leaves your computer. Free forever.
         </p>
+        <div className="landing-disclaimer">
+          <strong>Important:</strong> No financial planner, advisor, or tax professional was involved
+          in creating or validating these results. The outputs are ideas and potential solutions for
+          your own review, not financial advice.
+        </div>
         <div className="landing-cta">
           <button className="primary large" onClick={onLaunch}>
             Launch the planner
@@ -122,9 +127,10 @@ export function Landing({ onLaunch }: { onLaunch: () => void }) {
         </Faq>
         <Faq q="Is this financial advice?">
           No. Retire Right is an educational modeling tool, not tax preparation software or
-          personalized financial advice. For real decisions, work with a fee-only CFP or tax
-          professional. Use the output and AI-prompt export as starting points for that
-          conversation.
+          personalized financial advice. The output is meant to be used as ideas and potential
+          solutions for your own review. No financial planner, advisor, or tax professional was
+          involved in any result, and no recommendation should be treated as individualized
+          financial advice. For real decisions, work with a qualified professional.
         </Faq>
         <Faq q="Can I support the project?">
           <>
@@ -160,8 +166,9 @@ export function Landing({ onLaunch }: { onLaunch: () => void }) {
           </div>
         </div>
         <div className="landing-footer-legal">
-          Educational tool. Not tax prep, not investment advice. Tax rules based on 2025 U.S.
-          current law; verify with a professional before acting.
+          Educational tool. Results are ideas and potential solutions only, not financial advice.
+          No financial planner or advisor was involved in any result. Tax rules based on 2025 U.S.
+          current law; verify with a qualified professional before acting.
         </div>
       </footer>
     </div>
